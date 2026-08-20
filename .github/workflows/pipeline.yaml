@@ -21,4 +21,4 @@ jobs: # multiple processing running at same time like a container
         run: npm install
 
       - name: Run tests
-        run: npm tests
+        run: npm run tests
