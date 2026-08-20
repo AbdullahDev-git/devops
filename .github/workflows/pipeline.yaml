@@ -8,17 +8,17 @@ jobs: # multiple processing running at same time like a container
   build:
     runs-on: ubuntu-latest # because ubuntu is faster than others
 
-steps:
-  - name: Checkout code
-    uses: actions/checkout@v5
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v5
 
-  - name: Set up Nodejs
-    uses: actions/setup-node@v3
-    with:
-      node-version: 16
+      - name: Set up Nodejs
+        uses: actions/setup-node@v3
+        with:
+         node-version: 16
 
-  - name: Install Dependencies
-    run: npm install
+      - name: Install Dependencies
+        run: npm install
 
-  - name: Run tests
-    run: npm tests
+      - name: Run tests
+        run: npm tests
